@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse our complete collection of premium print-on-demand apparel and accessories.">
+    <title>Shop All Products | MONOCHROME</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdn.snipcart.com/themes/v3.7.1/default/snipcart.css" />
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="nav-logo">MONOCHROME</a>
+            <div class="nav-links">
+                <a href="../index.html">Home</a>
+                <a href="index.html" class="active">Shop</a>
+                <a href="../index.html#about">About</a>
+                <a href="../index.html#contact">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <button class="snipcart-checkout">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="9" cy="21" r="1"></circle>
+                        <circle cx="20" cy="21" r="1"></circle>
+                        <path d="m1 1 4 4 1 10h13l3-7H7"></path>
+                    </svg>
+                    <span class="snipcart-items-count"></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container">
+            <h1>Shop All Products</h1>
+            <p class="page-description">Premium quality apparel and accessories, printed on demand.</p>
+        </div>
+    </header>
+
+    <!-- Filter Bar -->
+    <section class="filter-bar">
+        <div class="container">
+            <div class="filter-options">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="apparel">Apparel</button>
+                <button class="filter-btn" data-filter="accessories">Accessories</button>
+            </div>
+            <div class="sort-options">
+                <label for="sort">Sort by:</label>
+                <select id="sort" name="sort">
+                    <option value="featured">Featured</option>
+                    <option value="price-low">Price: Low to High</option>
+                    <option value="price-high">Price: High to Low</option>
+                    <option value="newest">Newest</option>
+                </select>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Grid -->
+    <section class="products-section">
+        <div class="container">
+            <div class="products-grid" id="products-grid">
+                <!-- Product 1: Essential Tee -->
+                <article class="product-card" data-category="apparel" data-price="28">
+                    <a href="../products/essential-tee.html" class="product-link">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17e5?w=500&q=80" alt="Essential Black Tee" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h3>Essential Black Tee</h3>
+                            <p class="product-price">$28.00</p>
+                        </div>
+                    </a>
+                    <button class="btn btn-add-cart snipcart-add-item"
+                        data-item-id="essential-tee-black"
+                        data-item-price="28.00"
+                        data-item-url="/products/essential-tee.html"
+                        data-item-name="Essential Black Tee"
+                        data-item-image="https://images.unsplash.com/photo-1521572163474-6864f9cf17e5?w=500&q=80">
+                        Add to Cart
+                    </button>
+                </article>
+
+                <!-- Product 2: Premium Hoodie -->
+                <article class="product-card" data-category="apparel" data-price="58">
+                    <a href="../products/hoodie.html" class="product-link">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=500&q=80" alt="Premium Hoodie" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h3>Premium Hoodie</h3>
+                            <p class="product-price">$58.00</p>
+                        </div>
+                    </a>
+                    <button class="btn btn-add-cart snipcart-add-item"
+                        data-item-id="premium-hoodie"
+                        data-item-price="58.00"
+                        data-item-url="/products/hoodie.html"
+                        data-item-name="Premium Hoodie"
+                        data-item-image="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=500&q=80">
+                        Add to Cart
+                    </button>
+                </article>
+
+                <!-- Product 3: Classic Cap -->
+                <article class="product-card" data-category="accessories" data-price="25">
+                    <a href="../products/cap.html" class="product-link">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=500&q=80" alt="Classic Cap" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h3>Classic Cap</h3>
+                            <p class="product-price">$25.00</p>
+                        </div>
+                    </a>
+                    <button class="btn btn-add-cart snipcart-add-item"
+                        data-item-id="classic-cap"
+                        data-item-price="25.00"
+                        data-item-url="/products/cap.html"
+                        data-item-name="Classic Cap"
+                        data-item-image="https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=500&q=80">
+                        Add to Cart
+                    </button>
+                </article>
+
+                <!-- Product 4: Essential White Tee -->
+                <article class="product-card" data-category="apparel" data-price="28">
+                    <a href="../products/essential-tee.html" class="product-link">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=500&q=80" alt="Essential White Tee" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h3>Essential White Tee</h3>
+                            <p class="product-price">$28.00</p>
+                        </div>
+                    </a>
+                    <button class="btn btn-add-cart snipcart-add-item"
+                        data-item-id="essential-tee-white"
+                        data-item-price="28.00"
+                        data-item-url="/products/essential-tee.html"
+                        data-item-name="Essential White Tee"
+                        data-item-image="https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=500&q=80">
+                        Add to Cart
+                    </button>
+                </article>
+
+                <!-- Product 5: Zip Hoodie -->
+                <article class="product-card" data-category="apparel" data-price="65">
+                    <a href="../products/hoodie.html" class="product-link">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1620799140408-edc6dcb6d6b5?w=500&q=80" alt="Zip Hoodie" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h3>Zip Hoodie</h3>
+                            <p class="product-price">$65.00</p>
+                        </div>
+                    </a>
+                    <button class="btn btn-add-cart snipcart-add-item"
+                        data-item-id="zip-hoodie"
+                        data-item-price="65.00"
+                        data-item-url="/products/hoodie.html"
+                        data-item-name="Zip Hoodie"
+                        data-item-image="https://images.unsplash.com/photo-1620799140408-edc6dcb6d6b5?w=500&q=80">
+                        Add to Cart
+                    </button>
+                </article>
+
+                <!-- Product 6: Beanie -->
+                <article class="product-card" data-category="accessories" data-price="22">
+                    <a href="../products/cap.html" class="product-link">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1576871337632-512e21c6c84b?w=500&q=80" alt="Premium Beanie" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h3>Premium Beanie</h3>
+                            <p class="product-price">$22.00</p>
+                        </div>
+                    </a>
+                    <button class="btn btn-add-cart snipcart-add-item"
+                        data-item-id="premium-beanie"
+                        data-item-price="22.00"
+                        data-item-url="/products/cap.html"
+                        data-item-name="Premium Beanie"
+                        data-item-image="https://images.unsplash.com/photo-1576871337632-512e21c6c84b?w=500&q=80">
+                        Add to Cart
+                    </button>
+                </article>
+
+                <!-- Product 7: Long Sleeve Tee -->
+                <article class="product-card" data-category="apparel" data-price="35">
+                    <a href="../products/essential-tee.html" class="product-link">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1618354691373-d851c3b29d56?w=500&q=80" alt="Long Sleeve Tee" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h3>Long Sleeve Tee</h3>
+                            <p class="product-price">$35.00</p>
+                        </div>
+                    </a>
+                    <button class="btn btn-add-cart snipcart-add-item"
+                        data-item-id="long-sleeve-tee"
+                        data-item-price="35.00"
+                        data-item-url="/products/essential-tee.html"
+                        data-item-name="Long Sleeve Tee"
+                        data-item-image="https://images.unsplash.com/photo-1618354691373-d851c29d56?w=500&q=80">
+                        Add to Cart
+                    </button>
+                </article>
+
+                <!-- Product 8: Dad Hat -->
+                <article class="product-card" data-category="accessories" data-price="25">
+                    <a href="../products/cap.html" class="product-link">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1534215754734-18e55d13e346?w=500&q=80" alt="Dad Hat" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h3>Dad Hat</h3>
+                            <p class="product-price">$25.00</p>
+                        </div>
+                    </a>
+                    <button class="btn btn-add-cart snipcart-add-item"
+                        data-item-id="dad-hat"
+                        data-item-price="25.00"
+                        data-item-url="/products/cap.html"
+                        data-item-name="Dad Hat"
+                        data-item-image="https://images.unsplash.com/photo-1534215754734-18e55d13e346?w=500&q=80">
+                        Add to Cart
+                    </button>
+                </article>
+
+                <!-- Product 9: Crewneck Sweatshirt -->
+                <article class="product-card" data-category="apparel" data-price="48">
+                    <a href="../products/hoodie.html" class="product-link">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1507393025301-1bc0f918707d?w=500&q=80" alt="Crewneck Sweatshirt" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h3>Crewneck Sweatshirt</h3>
+                            <p class="product-price">$48.00</p>
+                        </div>
+                    </a>
+                    <button class="btn btn-add-cart snipcart-add-item"
+                        data-item-id="crewneck-sweatshirt"
+                        data-item-price="48.00"
+                        data-item-url="/products/hoodie.html"
+                        data-item-name="Crewneck Sweatshirt"
+                        data-item-image="https://images.unsplash.com/photo-1507393025301-1bc0f918707d?w=500&q=80">
+                        Add to Cart
+                    </button>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="../index.html" class="nav-logo">MONOCHROME</a>
+                    <p>Premium print-on-demand merchandise. Quality meets sustainability.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Shop</h4>
+                    <a href="index.html">All Products</a>
+                    <a href="index.html#apparel">Apparel</a>
+                    <a href="index.html#accessories">Accessories</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <a href="../index.html#about">About Us</a>
+                    <a href="../index.html#contact">Contact</a>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Support</h4>
+                    <a href="#">FAQ</a>
+                    <a href="#">Shipping Info</a>
+                    <a href="#">Returns</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 MONOCHROME. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Snipcart -->
+    <div hidden id="snipcart" data-api-key="YOUR_SNIPCART_API_KEY"></div>
+    <script async src="https://cdn.snipcart.com/themes/v3.7.1/default/snipcart.js"></script>
+    <script src="../js/cart.js"></script>
+</body>
+</html>

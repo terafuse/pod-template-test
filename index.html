@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Premium Print-on-Demand merchandise. Quality apparel and accessories.">
+    <title>MONOCHROME | Premium POD Store</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdn.snipcart.com/themes/v3.7.1/default/snipcart.css" />
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">MONOCHROME</a>
+            <div class="nav-links">
+                <a href="index.html" class="active">Home</a>
+                <a href="shop/index.html">Shop</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <button class="snipcart-checkout">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="9" cy="21" r="1"></circle>
+                        <circle cx="20" cy="21" r="1"></circle>
+                        <path d="m1 1 4 4 1 10h13l3-7H7"></path>
+                    </svg>
+                    <span class="snipcart-items-count"></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Premium Quality.<br>Printed On Demand.</h1>
+            <p class="hero-subtitle">Minimal design. Maximum impact. Ethically sourced apparel that speaks your style.</p>
+            <div class="hero-cta">
+                <a href="shop/index.html" class="btn btn-primary">Shop Collection</a>
+                <a href="#about" class="btn btn-secondary">Learn More</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80" alt="Premium apparel collection" loading="lazy">
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="featured">
+        <div class="container">
+            <h2 class="section-title">Best Sellers</h2>
+            <div class="products-grid">
+                <!-- Product Card 1 -->
+                <article class="product-card">
+                    <a href="products/essential-tee.html" class="product-link">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17e5?w=500&q=80" alt="Essential Black Tee">
+                        </div>
+                        <div class="product-info">
+                            <h3>Essential Black Tee</h3>
+                            <p class="product-price">$28.00</p>
+                        </div>
+                    </a>
+                    <button class="btn btn-add-cart snipcart-add-item"
+                        data-item-id="essential-tee-black"
+                        data-item-price="28.00"
+                        data-item-url="/products/essential-tee.html"
+                        data-item-name="Essential Black Tee"
+                        data-item-image="https://images.unsplash.com/photo-1521572163474-6864f9cf17e5?w=500&q=80"
+                        data-item-description="Premium cotton tee in classic black">
+                        Add to Cart
+                    </button>
+                </article>
+
+                <!-- Product Card 2 -->
+                <article class="product-card">
+                    <a href="products/hoodie.html" class="product-link">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=500&q=80" alt="Premium Hoodie">
+                        </div>
+                        <div class="product-info">
+                            <h3>Premium Hoodie</h3>
+                            <p class="product-price">$58.00</p>
+                        </div>
+                    </a>
+                    <button class="btn btn-add-cart snipcart-add-item"
+                        data-item-id="premium-hoodie"
+                        data-item-price="58.00"
+                        data-item-url="/products/hoodie.html"
+                        data-item-name="Premium Hoodie"
+                        data-item-image="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=500&q=80"
+                        data-item-description="Comfortable premium hoodie">
+                        Add to Cart
+                    </button>
+                </article>
+
+                <!-- Product Card 3 -->
+                <article class="product-card">
+                    <a href="products/cap.html" class="product-link">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=500&q=80" alt="Classic Cap">
+                        </div>
+                        <div class="product-info">
+                            <h3>Classic Cap</h3>
+                            <p class="product-price">$25.00</p>
+                        </div>
+                    </a>
+                    <button class="btn btn-add-cart snipcart-add-item"
+                        data-item-id="classic-cap"
+                        data-item-price="25.00"
+                        data-item-url="/products/cap.html"
+                        data-item-name="Classic Cap"
+                        data-item-image="https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=500&q=80"
+                        data-item-description="Adjustable classic cap">
+                        Add to Cart
+                    </button>
+                </article>
+            </div>
+            <div class="section-cta">
+                <a href="shop/index.html" class="btn btn-outline">View All Products</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <h2>Quality You Can Feel</h2>
+                    <p>Every product is crafted with intention. We source premium materials, partner with ethical manufacturers, and print each piece on demand—reducing waste while delivering excellence.</p>
+                    <ul class="features-list">
+                        <li>
+                            <span class="feature-icon">✓</span>
+                            <span>100% organic cotton options</span>
+                        </li>
+                        <li>
+                            <span class="feature-icon">✓</span>
+                            <span>Printed in the USA & EU</span>
+                        </li>
+                        <li>
+                            <span class="feature-icon">✓</span>
+                            <span>Carbon-neutral shipping</span>
+                        </li>
+                        <li>
+                            <span class="feature-icon">✓</span>
+                            <span>30-day satisfaction guarantee</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1558171813-4c088753af8f?w=600&q=80" alt="Quality craftsmanship" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="container">
+            <h3>Stay in the Loop</h3>
+            <p>Get early access to new designs and exclusive offers.</p>
+            <form class="newsletter-form" action="#" method="POST">
+                <input type="email" name="email" placeholder="Enter your email" required>
+                <button type="submit" class="btn btn-primary">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="nav-logo">MONOCHROME</a>
+                    <p>Premium print-on-demand merchandise. Quality meets sustainability.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Shop</h4>
+                    <a href="shop/index.html">All Products</a>
+                    <a href="shop/index.html#apparel">Apparel</a>
+                    <a href="shop/index.html#accessories">Accessories</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <a href="#about">About Us</a>
+                    <a href="#contact">Contact</a>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Support</h4>
+                    <a href="#">FAQ</a>
+                    <a href="#">Shipping Info</a>
+                    <a href="#">Returns</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 MONOCHROME. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Snipcart -->
+    <div hidden id="snipcart" data-api-key="YOUR_SNIPCART_API_KEY"></div>
+    <script async src="https://cdn.snipcart.com/themes/v3.7.1/default/snipcart.js"></script>
+    <script src="js/cart.js"></script>
+</body>
+</html>

@@ -1,0 +1,272 @@
+/* ===================================
+   MONOCHROME POD Store - Cart Styles
+   Snipcart v3.7 Customization
+   =================================== */
+
+/* Snipcart Modal Overlay */
+.snipcart-modal__container {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* Cart Header */
+.snipcart-cart-header {
+    background: #000;
+    border-bottom: none;
+}
+
+.snipcart-cart-header__title {
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+}
+
+/* Cart Summary */
+.snipcart-cart-summary {
+    border-color: #e5e5e5;
+}
+
+.snipcart-cart-summary-items {
+    color: #525252;
+}
+
+/* Product Rows */
+.snipcart-item-list {
+    padding: 0;
+}
+
+.snipcart-item {
+    border-bottom: 1px solid #e5e5e5;
+    padding: 1.5rem 0;
+}
+
+.snipcart-item__info {
+    font-family: 'Inter', sans-serif;
+}
+
+.snipcart-item__name {
+    font-weight: 600;
+    color: #000;
+}
+
+.snipcart-item__price {
+    color: #525252;
+}
+
+/* Quantity Controls */
+.snipcart-item-quantity {
+    background: #f5f5f5;
+    border-radius: 4px;
+}
+
+.snipcart-item-quantity__btn {
+    background: #000;
+    color: #fff;
+}
+
+.snipcart-item-quantity__btn:hover {
+    background: #262626;
+}
+
+.snipcart-item-quantity__input {
+    font-family: 'Inter', sans-serif;
+}
+
+/* Remove Button */
+.snipcart-item__button--remove {
+    color: #737373;
+}
+
+.snipcart-item__button--remove:hover {
+    color: #000;
+}
+
+/* Footer Summary */
+.snipcart-cart-summary-footer {
+    background: #f5f5f5;
+    border-top: 1px solid #e5e5e5;
+}
+
+.snipcart-cart-summary-total {
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+    color: #000;
+}
+
+.snipcart-cart-summary-total__price {
+    font-size: 1.5rem;
+}
+
+/* Checkout Button */
+.snipcart-cart__checkout-button {
+    background: #000;
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    padding: 1rem 2rem;
+    border-radius: 4px;
+    transition: background 150ms ease;
+}
+
+.snipcart-cart__checkout-button:hover {
+    background: #262626;
+}
+
+.snipcart-cart__checkout-button--highlight {
+    background: #000;
+}
+
+.snipcart-cart__checkout-button--highlight:hover {
+    background: #262626;
+}
+
+/* Form Inputs */
+.snipcart-form__input {
+    border: 1px solid #d4d4d4;
+    border-radius: 4px;
+    font-family: 'Inter', sans-serif;
+    padding: 0.75rem 1rem;
+}
+
+.snipcart-form__input:focus {
+    border-color: #000;
+    box-shadow: none;
+}
+
+.snipcart-form__label {
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    color: #404040;
+}
+
+/* Dropdown Select */
+.snipcart-form__select {
+    border: 1px solid #d4d4d4;
+    border-radius: 4px;
+    font-family: 'Inter', sans-serif;
+}
+
+.snipcart-form__select:focus {
+    border-color: #000;
+}
+
+/* Error States */
+.snipcart-form__error {
+    color: #dc2626;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.875rem;
+}
+
+.snipcart-form__input--error {
+    border-color: #dc2626;
+}
+
+/* Payment Methods */
+.snipcart-payment-methods {
+    border: 1px solid #e5e5e5;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.snipcart-payment-methods__item {
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.snipcart-payment-methods__item:last-child {
+    border-bottom: none;
+}
+
+.snipcart-payment-methods__item--selected {
+    background: #f5f5f5;
+}
+
+/* Order Summary */
+.snipcart-order-summary {
+    background: #f5f5f5;
+    border-radius: 8px;
+    padding: 1.5rem;
+}
+
+.snipcart-order-summary__title {
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+/* Discounts */
+.snipcart-discounts {
+    background: #f5f5f5;
+    border-radius: 4px;
+    padding: 1rem;
+}
+
+.snipcart-discounts__button {
+    color: #000;
+    font-weight: 500;
+}
+
+/* Loading State */
+.snipcart-loading {
+    color: #525252;
+}
+
+/* Close Button */
+.snipcart__close-modal {
+    background: transparent;
+}
+
+.snipcart__close-modal:hover {
+    background: rgba(0, 0, 0, 0.05);
+}
+
+/* Mobile Adjustments */
+@media (max-width: 768px) {
+    .snipcart-cart-header {
+        padding: 1rem;
+    }
+    
+    .snipcart-cart__checkout-button {
+        width: 100%;
+    }
+    
+    .snipcart-item {
+        flex-direction: column;
+        gap: 1rem;
+    }
+}
+
+/* Custom Cart Button Badge */
+.snipcart-cart-button {
+    position: relative;
+}
+
+.snipcart-cart-button__count {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    background: #000;
+    color: #fff;
+    font-size: 0.75rem;
+    font-weight: 600;
+    min-width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Animations */
+@keyframes snipcartFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.snipcart-modal__container {
+    animation: snipcartFadeIn 200ms ease-out;
+}
